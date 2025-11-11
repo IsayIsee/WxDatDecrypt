@@ -1,3 +1,23 @@
+## 📌 关于本项目
+
+本项目是基于 [recarto404/WxDatDecrypt](https://github.com/recarto404/WxDatDecrypt) 的个人维护版本。
+
+**原项目**: https://github.com/recarto404/WxDatDecrypt  
+**原作者**: recarto404  
+**原项目许可证**: MIT License
+
+### 与原项目的关系
+
+- 本项目保持与上游项目同步更新
+- 在原项目基础上进行了 [个人定制/bug修复/功能增强等]
+- 遵循原项目的开源许可证条款
+
+### 贡献
+
+如果您的改进适用于所有用户,建议直接向[原项目](https://github.com/recarto404/WxDatDecrypt)提交 Pull Request。
+
+# 以下为源项目内容
+
 # 微信图片查看器
 
 > 一个用于查看和解密微信图片文件的工具
